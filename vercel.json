@@ -2,11 +2,10 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/", "destination": "/home/index.html" },
-    { "source": "/home", "destination": "/home/index.html" },
-    { "source": "/bouquet", "destination": "/01-bouquet/index.html" },
-    { "source": "/garden", "destination": "/02-garden/index.html" },
-    { "source": "/rose", "destination": "/04-rose/index.html" },
-    { "source": "/teddy", "destination": "/05-teddy/index.html" }
+    { "source": "/", "destination": "/home" },
+    { "source": "/bouquet", "destination": "/01-bouquet" },
+    { "source": "/garden", "destination": "/02-garden" },
+    { "source": "/rose", "destination": "/04-rose" },
+    { "source": "/teddy", "destination": "/05-teddy" }
   ]
 }
